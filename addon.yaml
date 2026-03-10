@@ -1,0 +1,19 @@
+name: "Autoterm Air 2D"
+description: "Autoterm Air 2D MQTT Bridge"
+version: "2.0.0"
+slug: "autoterm_air_2d"
+init: false
+
+options:
+  serial_port: "/dev/ttyUSB0"
+  mqtt_host: "127.0.0.1"
+  mqtt_port: 1883
+  mqtt_topic: "autoterm/air2d"
+
+schema:
+  serial_port: "str"
+  mqtt_host: "str"
+  mqtt_port: "port"
+  mqtt_topic: "str"
+
+startup: services
